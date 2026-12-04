@@ -1,20 +1,7 @@
 {
 "version": 1,
-"lastUpdate": "2026-12-04T18:21:00Z",
+"lastUpdate": "2026-12-04T20:19:00Z",
 "news": [
-{
-"id": "n20261204-02",
-"date": "2026-12-04",
-"title": {
-"fa": "بهبود سیستم پرش روباه",
-"en": "Fox Jump System Improved"
-},
-"content": {
-"fa": "در آپدیت جدید بازی، سیستم پرش و فرود روباه بهبود پیدا کرده است! 🦊\n\nاز این پس با افزایش سرعت بازی، روباه سریع‌تر فرود می‌آید و زودتر برای پرش بعدی آماده می‌شود.\n\nتغییرات این نسخه:\n• افزایش سرعت فرود در سرعت‌های بالا\n• حفظ ارتفاع پرش قبلی\n• بدون تغییر در فاصله بین موانع\n\nاز همراهی شما متشکریم ❤️",
-"en": "The fox's jumping and landing system has been improved! 🦊\n\nAs the game speed increases, the fox now lands faster and gets ready for the next jump sooner.\n\nUpdate changes:\n• Faster landing at higher game speeds\n• Original jump height preserved\n• No changes to obstacle spacing\n\nThank you for playing! ❤️"
-},
-"important": false
-},
 {
 "id": "n20261204-01",
 "date": "2026-12-04",
@@ -27,32 +14,6 @@
 "en": "The Autumn NFT will end on December 20 (29 Azar).\n\nAfter this date, only the Classic NFT will be available.\n\nRequirements:\n• Autumn NFT: Score 300\n• Classic NFT: Score 500\n\nTotal supply:\n• Autumn NFT: Only 100 pieces\n• Classic NFT: Only 100 pieces\n\nThank you for your support.\n\nTo receive your NFT, please message us on Telegram:\n@MR_GAME2089"
 },
 "important": true
-},
-{
-"id": "n20261204-03",
-"date": "2026-12-04",
-"title": {
-"fa": "✨ بهبودهای جدید در راه است!",
-"en": "✨ New Improvements Are Coming!"
-},
-"content": {
-"fa": "ما همیشه در تلاشیم Fox Eggs را بهتر و جذاب‌تر کنیم! در به‌روزرسانی‌های آینده، بهبودهایی برای تجربه بازی، عملکرد روان‌تر و رفع مشکلات احتمالی در نظر گرفته‌ایم. ممنون که همراه ما هستید! 🦊🥚",
-"en": "We are always working to make Fox Eggs better and more exciting! Future updates will focus on improving gameplay, smoother performance, and fixing potential issues. Thanks for being part of our journey! 🦊🥚"
-},
-"important": false
-},
-{
-"id": "n20261204-04",
-"date": "2026-12-04",
-"title": {
-"fa": "🎮 چالش رکورد جدید!",
-"en": "🎮 New High Score Challenge!"
-},
-"content": {
-"fa": "آماده‌ای رکورد خودت را در Fox Eggs بشکنی؟ 🦊🥚\n\nبه بازی برگرد، مهارتت را امتحان کن و تلاش کن بهترین رکوردت را ثبت کنی!\n\nهر بازی یک فرصت تازه برای بهتر شدن است. موفق باشی! ❤️",
-"en": "Ready to beat your personal best in Fox Eggs? 🦊🥚\n\nJump back into the game, test your skills, and try to set a new high score!\n\nEvery game is a new chance to improve. Good luck! ❤️"
-},
-"important": false
 }
 ]
 }
