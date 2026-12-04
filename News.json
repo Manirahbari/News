@@ -108,27 +108,31 @@
     <p class="footer" id="footerText">Fox Eggs · اطلاعیه رسمی</p>
   </main>
 
+  <script type="application/json" id="fox-eggs-news-data">
+{
+  "version": 1,
+  "lastUpdate": "2026-12-04T12:00:00Z",
+  "news": [
+    {
+      "id": "n20261204-01",
+      "date": "2026-12-04",
+      "title": {
+        "fa": "پایان NFT پاییزی",
+        "en": "Autumn NFT Ending Soon"
+      },
+      "content": {
+        "fa": "NFT پاییزی در تاریخ ۲۹ آذر به پایان می‌رسد.\n\nپس از این تاریخ، تنها امکان دریافت NFT کلاسیک فراهم خواهد بود.\n\nشرایط دریافت:\n• NFT پاییزی: رکورد ۳۰۰\n• NFT کلاسیک: رکورد ۵۰۰\n\nتعداد کل:\n• NFT پاییزی: فقط ۱۰۰ عدد\n• NFT کلاسیک: فقط ۱۰۰ عدد\n\nاز همراهی شما متشکریم.\n\nجهت دریافت به آیدی زیر در تلگرام پیام دهید:\n@آیدی_اینجا",
+        "en": "The Autumn NFT will end on December 20 (29 Azar).\n\nAfter this date, only the Classic NFT will be available.\n\nRequirements:\n• Autumn NFT: Score 300\n• Classic NFT: Score 500\n\nTotal supply:\n• Autumn NFT: Only 100 pieces\n• Classic NFT: Only 100 pieces\n\nThank you for your support.\n\nTo receive your NFT, please message us on Telegram:\n@ID_HERE"
+      },
+      "important": true
+    }
+  ]
+}
+</script>
+
   <script>
     // برای ویرایش خبر، متن‌های fa و en را در همین بخش تغییر بده.
-    const NEWS = {
-      version: 1,
-      lastUpdate: "2026-12-04T12:00:00Z",
-      news: [
-        {
-          id: "n20261204-01",
-          date: "2026-12-04",
-          title: {
-            fa: "پایان NFT پاییزی",
-            en: "Autumn NFT Ending Soon"
-          },
-          content: {
-            fa: "NFT پاییزی در تاریخ ۲۹ آذر به پایان می‌رسد.\n\nپس از این تاریخ، تنها امکان دریافت NFT کلاسیک فراهم خواهد بود.\n\nشرایط دریافت:\n• NFT پاییزی: رکورد ۳۰۰\n• NFT کلاسیک: رکورد ۵۰۰\n\nتعداد کل:\n• NFT پاییزی: فقط ۱۰۰ عدد\n• NFT کلاسیک: فقط ۱۰۰ عدد\n\nاز همراهی شما متشکریم.\n\nجهت دریافت به آیدی زیر در تلگرام پیام دهید:\n@آیدی_اینجا",
-            en: "The Autumn NFT will end on December 20 (29 Azar).\n\nAfter this date, only the Classic NFT will be available.\n\nRequirements:\n• Autumn NFT: Score 300\n• Classic NFT: Score 500\n\nTotal supply:\n• Autumn NFT: Only 100 pieces\n• Classic NFT: Only 100 pieces\n\nThank you for your support.\n\nTo receive your NFT, please message us on Telegram:\n@ID_HERE"
-          },
-          important: true
-        }
-      ]
-    };
+    const NEWS = JSON.parse(document.getElementById("fox-eggs-news-data").textContent);
 
     let currentLanguage = "fa";
     const $ = (id) => document.getElementById(id);
