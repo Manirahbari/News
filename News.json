@@ -17,3 +17,16 @@
     }
   ]
 }
+{
+  "id": "n20261204-02",
+  "date": "2026-12-04",
+  "title": {
+    "fa": "بهبود سیستم پرش روباه",
+    "en": "Fox Jump System Improved"
+  },
+  "content": {
+    "fa": "در آپدیت جدید بازی، سیستم پرش و فرود روباه بهبود پیدا کرده است! 🦊\n\nاز این پس با افزایش سرعت بازی، روباه سریع‌تر فرود می‌آید و زودتر برای پرش بعدی آماده می‌شود.\n\nتغییرات این نسخه:\n• افزایش سرعت فرود در سرعت‌های بالا\n• حفظ ارتفاع پرش قبلی\n• بدون تغییر در فاصله بین موانع\n\nاز همراهی شما متشکریم ❤️",
+    "en": "The fox's jumping and landing system has been improved! 🦊\n\nAs the game speed increases, the fox now lands faster and gets ready for the next jump sooner.\n\nUpdate changes:\n• Faster landing at higher game speeds\n• Original jump height preserved\n• No changes to obstacle spacing\n\nThank you for playing! ❤️"
+  },
+  "important": false
+}
